@@ -1,0 +1,5 @@
+-r requirements.txt
+catboost==1.2.2
+scikit-learn==1.4.2
+ipykernel>=6,<7
+jupyterlab>=4,<5

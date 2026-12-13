@@ -1,0 +1,11 @@
+{
+  "repo_id": "XeOneD/avito-winter-price-reader-1dd33ae6",
+  "revision": "e6e70df3d68ee2b1149a2d9825fb06bf1c727361",
+  "sha256": {
+    "model.safetensors": "1dd33ae6c7722b1622a846a17129aa3dfb667cf4791bf8c0f5937cfb59eddfc3",
+    "vocab.json": "94a07892e0d499b4b025bc53e414c958b4cc7716f8a6edb9bbb9aee9d98f8817",
+    "merges.txt": "61f573509477d178c8c2536b4d4ad70124a9569fdd216745959a0d0ea94beb7e",
+    "config.json": "85609e82dd32bbb2e726252d1491ea9cfddcec4c6de8c7fe50bcd68c5e9e8cb7",
+    "README.md": "88d1cf808588c9d6836efeb65d6cf5d234db6682008d6dffb70a6aff054eaeed"
+  }
+}
