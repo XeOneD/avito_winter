@@ -8,10 +8,13 @@ __pycache__/
 /*.md
 !/README.md
 
-/data/
+/data/*
+!/data/.gitkeep
 /archive/
-/artifacts/
-/results/
+/artifacts/*
+!/artifacts/.gitkeep
+/results/*
+!/results/.gitkeep
 /gpu_launch/
 catboost_info/
 *.csv
